@@ -178,3 +178,33 @@
 .schedule__row:nth-child(even) {
     background-color: #dee2d6;
 }
+
+/* Адаптив */
+@media (max-width: 600px) {
+    .header__title {
+        font-size: 1.5rem;
+    }
+
+    .tour__title,
+    .schedule__title {
+        font-size: 1.25rem;
+    }
+
+    .main {
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .tour,
+    .schedule {
+        padding: 16px;
+    }
+
+    .schedule__table {
+        font-size: 0.85rem;
+    }
+
+    .schedule__cell {
+        padding: 8px;
+    }
+}
