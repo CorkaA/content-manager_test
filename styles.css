@@ -1,0 +1,180 @@
+/* Базовые стили */
+:root {
+    --color-bg: #d1d4cb;
+    --color-header: #abb1a2;
+    --color-tour: #dbded5;
+    --color-text: #092722;
+    --color-text-muted: #677472;
+    --color-border: #a2a4b1;
+    --font-base: "Tahoma", sans-serif;
+    --radius: 10px;    
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+.page {
+    margin: 0;
+    padding: 0;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    font-family: var(--font-base);
+}
+
+/* Header */
+.header {
+    padding: 30px 16px;
+    text-align: center;
+    background-color: var(--color-header);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header__title {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Main */
+
+.main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Tour */
+.tour {
+    background-color: var(--color-tour);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 25px;
+}
+
+.tour__header {
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed var(--color-border);
+}
+
+.tour__title {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+}
+
+.tour__dates {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--color-text-muted);
+}
+
+.tour__content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.tour__text {
+    margin: 0;
+    text-align: justify;
+}
+
+/* Figure */
+.figure {
+    margin: 0 0 20px;
+    border-radius: var(--radius);
+    overflow: hidden; 
+}
+
+.figure__image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Program */
+.program {
+    padding: 20px;
+    background-color: var(--color-bg);
+    border-left: 4px solid var(--color-header);
+    border-radius: var(--radius);
+}
+
+.program__title {
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+}
+
+.program__list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.program__item {
+    margin-bottom: 6px;
+}
+
+.program__item:last-child {
+    margin-bottom: 0;
+}
+
+/* Teacher */
+.tour__teacher {
+    margin: 0;
+}
+
+.tour__teacher-label {
+    font-weight: bold;
+}
+
+.tour__teacher-name {
+    color: var(--color-text);
+}
+
+/* Schedule */
+.schedule {
+    background-color: var(--color-tour);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 25px;
+}
+
+.schedule__title {
+    margin: 0 0 15px;
+    font-size: 1.5rem;
+}
+
+.schedule__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.schedule__row--head {
+    background-color: var(--color-bg);
+}
+
+.schedule__cell {
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.schedule__cell--head {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+}
+
+.schedule__row:nth-child(even) {
+    background-color: #dee2d6;
+}
